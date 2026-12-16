@@ -28,7 +28,7 @@ jobs:
       # mise.toml is the single source of tool versions. This installs Go,
       # gofumpt and golangci-lint, then runs the same gate a developer runs
       # locally. apidiff, gorelease and govulncheck are pinned by their tasks.
-      - uses: jdx/mise-action@c37c93293d6b742fc901e1406b8f764f6fb19dac # v2.4.4
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
         with:
           install: true
           cache: true
